@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeCode Router"
+  short_description: "Route work into the correct delivery workflow"
+  default_prompt: "Use $vibecode to route this request into the correct workflow."

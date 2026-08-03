@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer"
+  short_description: "Make user-facing prose sound naturally human"
+  default_prompt: "Use $humanizer to rewrite this text in a natural human voice."

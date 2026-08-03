@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec Kit Artifacts"
+  short_description: "Build a validated specification artifact chain"
+  default_prompt: "Use $speckit-artifacts to create and validate this feature specification."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brainstorming"
+  short_description: "Turn unclear ideas into one strong direction"
+  default_prompt: "Use $brainstorming to sharpen this idea and recommend one direction."
