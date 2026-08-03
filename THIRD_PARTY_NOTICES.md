@@ -1,6 +1,6 @@
 # Third-party notices
 
-This repository contains concise adaptations informed by the following MIT-licensed projects. The adaptations have been rewritten and integrated into the bundle's routing and authority model.
+This repository contains concise adaptations and one canonical vendored skill from the following MIT-licensed projects.
 
 ## Superpowers
 
@@ -19,9 +19,10 @@ This repository contains concise adaptations informed by the following MIT-licen
 ## Humanizer
 
 - Source: https://github.com/blader/humanizer
+- Vendored revision: `523374dee72d67c7b2b5f858ea0094ffda49c3ac`
 - License: MIT
 - Copyright (c) 2025 Siqi Chen
-- Informed: `humanizer`
+- Vendored unchanged: `skills/humanizer/SKILL.md` and `skills/humanizer/LICENSE`
 
 ## GitHub Spec Kit
 
