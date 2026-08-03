@@ -1,4 +1,4 @@
 interface:
   display_name: "Handoff"
-  short_description: "Transfer active work without losing context"
-  default_prompt: "Use $handoff to prepare this unfinished work for the next agent."
+  short_description: "Transfer verified state without losing context"
+  default_prompt: "Use $handoff to create a secure, continuation-ready handoff for the next agent."
