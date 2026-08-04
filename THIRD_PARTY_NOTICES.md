@@ -16,6 +16,13 @@ This repository contains concise adaptations and one canonical vendored skill fr
 - Informed: `grill-with-docs` and `handoff`
 - Copyright remains with Matt Pocock and upstream contributors.
 
+## Claude Skills
+
+- Source: https://github.com/alirezarezvani/claude-skills
+- License: MIT
+- Informed: handoff document architecture and validation gates
+- Copyright remains with Alireza Rezvani and upstream contributors.
+
 ## Humanizer
 
 - Source: https://github.com/blader/humanizer
