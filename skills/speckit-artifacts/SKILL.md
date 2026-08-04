@@ -16,18 +16,23 @@ Locate the project root containing `.specify/` and require:
 - `.agents/skills/speckit-plan/SKILL.md`
 - `.agents/skills/speckit-tasks/SKILL.md`
 - `.agents/skills/speckit-analyze/SKILL.md`
+- `.agents/skills/speckit-implement/SKILL.md`
+
+If `specify` is unavailable, stop and report:
+
+```bash
+uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+```
 
 If `.specify/` is absent, stop before writing artifacts and report:
 
 ```bash
-specify init --here --force --integration codex
+specify init --here --integration codex
 ```
 
-If a required skill is absent, stop and report:
+If a required skill is absent, inspect `specify integration status`. Report `specify integration install codex` when Codex is not installed; report `specify integration upgrade codex` when its installed files are missing or stale.
 
-```bash
-specify integration upgrade codex
-```
+Never add `--force` routinely; reserve it for explicit recovery after protecting local customizations.
 
 ## Workflow
 
